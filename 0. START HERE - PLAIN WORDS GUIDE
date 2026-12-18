@@ -1,0 +1,152 @@
+0. START HERE - A PLAIN WORDS GUIDE
+====================================
+QGNSF BANKING SYSTEM
+Quantum Guardian Neuromorphic System Fabric
+
+
+WELCOME
+
+Welcome, visitor. This short guide explains the whole package in
+simple words: what it is, who made it, how to read it, and what it
+honestly is - and is not. Read this page first. Everything else in
+this repository will make more sense after it.
+
+
+WHAT THIS IS
+
+This repository holds the founding papers of the QGNSF Banking
+System: a complete design for a new kind of banking system, built
+on the Quantum Guardian Neuromorphic System Fabric.
+
+It is a concept and a design specification - a full blueprint,
+drawn on paper, of how a bank could keep money safe in the age of
+quantum computers and fast, intelligent fraud.
+
+It is not a running bank system. Please read the honest standing
+below before anything else.
+
+
+WHO MADE IT, AND WHEN
+
+The papers were written in December 2025 by the Safeway Guardian
+Corporation technology and strategy teams, under the founder,
+Nick Santiago (Nicolas E. Santiago) of Asaka City, Saitama, Japan.
+
+On December 18, 2026, the founder opened this repository to the
+public himself, in his own words: a gold-mine concept - if banks
+and financial companies use this kind of idea, everybody can be
+protected. He opened it so that any company or individual may
+study the concept and use it.
+
+
+THE IDEA IN SIMPLE WORDS
+
+Today's banks guard money with locks made of mathematics -
+passwords and encryption. Those locks are strong today, but
+future quantum computers are expected to break them. Worse,
+criminals are already saving stolen, locked data now, planning
+to open it later when the quantum machines arrive.
+
+At the same time, fraud moves faster than the guards. Human
+teams and old rule-based software react after the money is gone.
+
+QGNSF is a design for a different kind of guard, in three parts:
+
+1. QUANTUM-SECURE MEMORY
+   Memory that keeps secrets using quantum-safe methods, so the
+   records stay locked even against quantum computers.
+
+2. A BRAIN-LIKE WATCHER (NEUROMORPHIC PROCESSING)
+   A processor built like a brain - a fabric of artificial
+   synapses - that watches every transaction as it happens and
+   learns the shape of honest behaviour and the shape of fraud,
+   instead of waiting for fixed rules to be broken.
+
+3. AN AI GUARDIAN
+   An autonomous guardian that watches the whole system all the
+   time - transactions, memory, and security together - and acts
+   at once when something is wrong.
+
+Joined together, the design aims at three things: money that
+settles almost instantly, fraud caught in real time, and records
+that stay safe in the quantum age.
+
+
+THE MAP OF THE PAPERS - HOW TO READ THEM
+
+Read them in this order:
+
+0. START HERE - PLAIN WORDS GUIDE (this file)
+   The simple explanation. You are reading it now.
+
+WHITEPAPER: QGNSF BANKING SYSTEM
+   The idea and why it matters, written for the public in
+   December 2025. Start the real reading here.
+
+1. EXECUTIVE SUMMARY (December 25, 2025)
+   The whole plan in one document: the crisis in today's
+   banking, the design that answers it, and the numbers the
+   authors project.
+
+2. TECHNICAL IMPLEMENTATION (December 25, 2025)
+   The deep engineering specification - the largest paper in
+   the package. Hardware, software, security, and operations,
+   in full detail, much of it written as code-shaped design.
+
+README.md
+   The front door of the repository - the short summary, the
+   paper map, the honest standing, and the terms of use.
+
+
+THE HONEST STANDING - PLEASE READ THIS
+
+- This is a CONCEPT and a DESIGN SPECIFICATION. It is a
+  blueprint, not a deployed banking system.
+- NO real bank runs on QGNSF today.
+- The hardware described in the papers has not been built by
+  us, and the system has not been run.
+- The numbers in the papers - speeds, savings, percentages -
+  are the authors' design targets and estimates, not
+  measurements taken from a working system.
+- Read this package as a seed planted in public: a studied
+  idea, offered openly, for others to learn from, test, and
+  one day build upon.
+
+
+A NOTE ABOUT THE OLD LABELS ON THE PAPERS
+
+The three dated papers were written in December 2025 as internal
+documents, and their headers still carry the old markings -
+RESTRICTED and CONFIDENTIAL. Those headers are part of the dated
+record, so they were left exactly as written.
+
+The truth of today is simple: on December 18, 2026, the founder
+opened the whole package to the public himself. The opening is
+real. The old headers are history.
+
+
+HOW YOU MAY USE THIS
+
+The founder's standing rule for all his works applies here:
+
+- FREE TO STUDY, and FREE TO USE the concept, with the
+  founder's permission and with credit given to the founder,
+  Nick Santiago / Safeway Guardian.
+- NEVER free to copy these papers and claim them as your own.
+- If you build from this concept, say where it came from.
+
+Questions and permission: through the founder's public pages
+(Safeway Guardian / QUENNE Initiative).
+
+
+THE FAMILY THIS BELONGS TO
+
+The QGNSF Banking System is one member of the Neuromorphic
+System Fabric family - the founder's line of quantum-neuromorphic
+works that began on November 8, 2025. It was born on
+December 24, 2025, and it stands in the family room of the
+SG Web App University, among the foundations of
+No. 130 NEUROMORPHIC SYSTEM FABRIC.
+
+Thank you for reading. Study well, build honestly, and protect
+the people around you.
